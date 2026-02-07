@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жетістіктер - Орда қорғанысы</title>
+    <meta name="description" content="Біздің сәтті кейстеріміз бен клиенттер пікірлері.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="light-theme">
+    <div class="preloader" id="preloader">
+        <div class="loader-logo">
+            <span class="loader-icon">⚖️</span>
+            <span class="loader-text">Орда<br>қорғанысы</span>
+        </div>
+        <div class="loader-line"></div>
+    </div>
+
+    <div class="page-background">
+        <div class="mesh-gradient"></div>
+        <div class="floating-icons">
+            <div class="law-icon icon-1"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div class="law-icon icon-2"><i class="fa-solid fa-gavel"></i></div>
+            <div class="law-icon icon-3"><i class="fa-solid fa-file-contract"></i></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <span class="logo-icon">⚖️</span>
+                    <span class="logo-text">Орда қорғанысы</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Басты бет</a></li>
+                    <li><a href="services.html" class="nav-link">Қызметтер</a></li>
+                    <li><a href="prices.html" class="nav-link">Бағасы</a></li>
+                    <li><a href="team.html" class="nav-link">Команда</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="cases.html" class="nav-link active">Жетістіктер</a></li>
+                    <li><a href="contact.html" class="nav-link">Байланыс</a></li>
+                </ul>
+                <div class="nav-right">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Тақырыпты ауыстыру">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="contact.html" class="cta-button" style="text-decoration: none;">Кеңес алу</a>
+                    <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Success Stories Section -->
+    <section class="success-stories" style="padding-top: 120px; min-height:80vh;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Жетістік тарихтары</span>
+                <h2 class="section-title">Біз сіздің мүдделеріңізді қорғаймыз</h2>
+                <p class="section-subtitle">
+                    Клиенттеріміздің нақты оқиғалары
+                </p>
+            </div>
+
+            <div class="testimonials-slider">
+                <!-- Using flex layout for track since script handles translate -->
+                <div class="testimonials-track" id="testimonials-track"
+                    style="display:flex; transition: transform 0.5s ease-in-out;">
+                    <!-- Add flex-shrink: 0 and width: 100% to cards so they slide properly -->
+                    <div class="testimonial-card" style="min-width: 100%; flex-shrink: 0;">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">
+                                <img src="client-1.jpg" alt="Клиент" id="client-img-1">
+                            </div>
+                            <div class="testimonial-author">
+                                <h4 class="author-name">Ирина М.</h4>
+                                <p class="author-case">Мүлікті бөлу</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Анна Петрованың кәсібилігінің арқасында ажырасуым барынша дұрыс өтті. Ол мүлікті әділ
+                            бөлуге көмектесіп, менің мүдделерімді қорғады. Осындай қиын кезеңдегі сезімтал
+                            қарым-қатынасы үшін өте ризамын."
+                        </p>
+                        <div class="testimonial-result">
+                            <span class="result-label">Нәтиже:</span>
+                            <span class="result-value">15 млн ₸ сомасына мүлікті әділ бөлу</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" style="min-width: 100%; flex-shrink: 0;">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">
+                                <img src="client-2.jpg" alt="Клиент" id="client-img-2">
+                            </div>
+                            <div class="testimonial-author">
+                                <h4 class="author-name">Сергей К.</h4>
+                                <p class="author-case">Тұтынушылар құқығын қорғау</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Елеулі жасырын ақаулары бар көлік сатып алдым. Елена Волкова толық құнын қайтарып,
+                            моральдық шығынды өтеуге көмектесті. Кәсіби көзқарас және керемет нәтиже!"
+                        </p>
+                        <div class="testimonial-result">
+                            <span class="result-label">Нәтиже:</span>
+                            <span class="result-value">2.5 млн ₸ қайтару + 150 мың ₸ өтемақы</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" style="min-width: 100%; flex-shrink: 0;">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">
+                                <img src="client-3.jpg" alt="Клиент" id="client-img-3">
+                            </div>
+                            <div class="testimonial-author">
+                                <h4 class="author-name">Мария Д.</h4>
+                                <p class="author-case">Мұрагерлік іс</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Көптеген үміткерлері бар күрделі мұрагерлік іс. Заңгерлер командасы менің заңды
+                            құқықтарымды қорғауға және тиесілі үлесімді алуға көмектесті. Төзімділік пен кәсібилік үшін
+                            рахмет!"
+                        </p>
+                        <div class="testimonial-result">
+                            <span class="result-label">Нәтиже:</span>
+                            <span class="result-value">8 млн ₸ тұратын мұра алу</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prev-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <div class="slider-dots" id="slider-dots"></div>
+                    <button class="slider-btn next" id="next-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚖️</span>
+                        <span class="logo-text">Орда қорғанысы</span>
+                    </div>
+                    <p class="footer-description">
+                        2008 жылдан бастап кәсіби заңгерлік көмек. Сіздің құқықтарыңыз бен мүдделеріңізді қорғаймыз.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Қызметтер</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Азаматтық құқық</a></li>
+                        <li><a href="services.html">Отбасылық құқық</a></li>
+                        <li><a href="services.html">Тұтынушылар құқығын қорғау</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Компания</h4>
+                    <ul class="footer-links">
+                        <li><a href="team.html">Біз жайлы</a></li>
+                        <li><a href="cases.html">Кейстер</a></li>
+                        <li><a href="contact.html">Байланыс</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Байланыс</h4>
+                    <ul class="footer-contacts">
+                        <li>+7 (777) 123-45-67</li>
+                        <li>info@lawfirm.kz</li>
+                        <li>Алматы, Абай даңғылы, 10</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Орда қорғанысы. Барлық құқықтар қорғалған.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <style>
+        /* Specific override for slider to work with JS implementation */
+        .testimonials-slider {
+            overflow: hidden;
+        }
+    </style>
+</body>
+
+</html>

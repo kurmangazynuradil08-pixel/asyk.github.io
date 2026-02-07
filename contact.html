@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Байланыс - Орда қорғанысы</title>
+    <meta name="description" content="Бізбен байланысу жолдары және кері байланыс формасы.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="light-theme">
+    <div class="preloader" id="preloader">
+        <div class="loader-logo">
+            <span class="loader-icon">⚖️</span>
+            <span class="loader-text">Орда<br>қорғанысы</span>
+        </div>
+        <div class="loader-line"></div>
+    </div>
+
+    <div class="page-background">
+        <div class="mesh-gradient"></div>
+        <div class="floating-icons">
+            <div class="law-icon icon-1"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div class="law-icon icon-2"><i class="fa-solid fa-gavel"></i></div>
+            <div class="law-icon icon-3"><i class="fa-solid fa-file-contract"></i></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <span class="logo-icon">⚖️</span>
+                    <span class="logo-text">Орда қорғанысы</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Басты бет</a></li>
+                    <li><a href="services.html" class="nav-link">Қызметтер</a></li>
+                    <li><a href="prices.html" class="nav-link">Бағасы</a></li>
+                    <li><a href="team.html" class="nav-link">Команда</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="cases.html" class="nav-link">Жетістіктер</a></li>
+                    <li><a href="contact.html" class="nav-link active">Байланыс</a></li>
+                </ul>
+                <div class="nav-right">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Тақырыпты ауыстыру">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="contact.html" class="cta-button" style="text-decoration: none;">Кеңес алу</a>
+                    <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" style="padding-top: 120px;">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="contact-title">Тегін кеңес алыңыз</h2>
+                    <p class="contact-subtitle">
+                        Біз сіздің барлық сұрақтарыңызға жауап береміз және оңтайлы шешім табуға көмектесеміз
+                    </p>
+
+                    <div class="contact-features">
+                        <div class="contact-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Құпиялылық</h4>
+                                <p>Ақпараттың толық құпиялылығына кепілдік береміз</p>
+                            </div>
+                        </div>
+                        <div class="contact-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Жылдам жауап</h4>
+                                <p>Сізбен 30 минут ішінде хабарласамыз</p>
+                            </div>
+                        </div>
+                        <div class="contact-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Тегін</h4>
+                                <p>Алғашқы кеңес мүлдем тегін</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <span class="method-icon">📞</span>
+                            <div>
+                                <p class="method-label">Телефон</p>
+                                <a href="tel:+74951234567" class="method-value">+7 (777) 123-45-67</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon">📧</span>
+                            <div>
+                                <p class="method-label">Email</p>
+                                <a href="mailto:info@lawfirm.kz" class="method-value">info@lawfirm.kz</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon">📍</span>
+                            <div>
+                                <p class="method-label">Мекенжай</p>
+                                <p class="method-value">Алматы, Абай даңғылы, 10</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Сіздің атыңыз</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Арман Омаров" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Телефон</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="example@mail.kz">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" class="form-label">Қызықтыратын қызмет</label>
+                        <select id="service" name="service" class="form-input">
+                            <option value="">Қызметті таңдаңыз</option>
+                            <option value="civil">Азаматтық құқық</option>
+                            <option value="family">Отбасылық құқық</option>
+                            <option value="consumer">Тұтынушылар құқығы</option>
+                            <option value="other">Басқа</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Жағдайыңызды сипаттаңыз</label>
+                        <textarea id="message" name="message" class="form-input" rows="4"
+                            placeholder="Мәселеңіз туралы айтып беріңіз..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Өтінім жіберу</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+
+                    <p class="form-privacy">
+                        Түймені басу арқылы сіз <a href="#">құпиялылық саясатымен</a> келісесіз
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚖️</span>
+                        <span class="logo-text">Орда қорғанысы</span>
+                    </div>
+                    <p class="footer-description">
+                        2008 жылдан бастап кәсіби заңгерлік көмек. Сіздің құқықтарыңыз бен мүдделеріңізді қорғаймыз.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Қызметтер</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Азаматтық құқық</a></li>
+                        <li><a href="services.html">Отбасылық құқық</a></li>
+                        <li><a href="services.html">Тұтынушылар құқығын қорғау</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Компания</h4>
+                    <ul class="footer-links">
+                        <li><a href="team.html">Біз жайлы</a></li>
+                        <li><a href="cases.html">Кейстер</a></li>
+                        <li><a href="contact.html">Байланыс</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Байланыс</h4>
+                    <ul class="footer-contacts">
+                        <li>+7 (777) 123-45-67</li>
+                        <li>info@lawfirm.kz</li>
+                        <li>Алматы, Абай даңғылы, 10</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Орда қорғанысы. Барлық құқықтар қорғалған.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
